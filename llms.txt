@@ -1,6 +1,6 @@
 # Intrepid Parallel, Lda
 
-> Intrepid Parallel, Lda is a software company in Lisbon, Portugal. It makes Windows desktop programs, with interfaces in 16 languages, under the mBrothers brand.
+> Intrepid Parallel, Lda is a software company in Lisbon, Portugal. It makes Windows desktop programs, with interfaces in up to 20 languages, under the mBrothers brand.
 
 mBrothers is a brand used by Intrepid Parallel, Lda.
 
@@ -11,7 +11,7 @@ mBrothers is a brand used by Intrepid Parallel, Lda.
 
 ## Links
 
-- [Intrepid Parallel](https://intrepidparallel.com/): the company's site, in 16 languages, with its philosophy: "Side by side, unafraid" — software built with rigour, shipped signed and tested, that works on the user's computer and says what it sends.
+- [Intrepid Parallel](https://intrepidparallel.com/): the company's site, in 20 languages, with its philosophy: "Side by side, unafraid" — software built with rigour, shipped signed and tested, that works on the user's computer and says what it sends.
 - [Legal notice](https://intrepidparallel.com/legal.html)
 - [GitHub](https://github.com/NuneX-mBrothers)
 - Contact: info@intrepidparallel.com

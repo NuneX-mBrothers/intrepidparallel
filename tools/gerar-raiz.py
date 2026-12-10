@@ -57,6 +57,11 @@ LINGUAS = [
     ("zh-TW", "zh-tw", "中文 (繁體)",  "zh-Hant", "zh_TW", "tw"),
     ("ja",    "ja",    "日本語",      "ja",      "ja_JP", "jp"),
     ("ko",    "ko",    "한국어",       "ko",      "ko_KR", "kr"),
+    # 10/12/2026: as 4 línguas novas, como no site do ExplorerFocus
+    ("el",    "el",    "Ελληνικά",   "el",      "el_GR", "gr"),
+    ("tr",    "tr",    "Türkçe",     "tr",      "tr_TR", "tr"),
+    ("uk",    "uk",    "Українська", "uk",      "uk_UA", "ua"),
+    ("he",    "he",    "עברית",      "he",      "he_IL", "il"),
 ]
 
 # A BARRA DA APP, espelhada: dezasseis bandeiras pela ordem da barra do
@@ -72,7 +77,11 @@ BARRA_DA_APP = [
     ("fr", "Français",       "fr"),
     ("it", "Italiano",       "it"),
     ("de", "Deutsch",        "de"),
+    ("gr", "Ελληνικά",       "el"),   # 10/12/2026: as 4 novas, na ordem da app e do site do EF
+    ("tr", "Türkçe",         "tr"),
     ("pl", "Polski",         "pl"),
+    ("ua", "Українська",     "uk"),
+    ("il", "עברית",          "he"),
     ("ru", "Русский",        "ru"),
     ("sa", "العربية",         "ar"),
     ("in", "हिन्दी",           "hi"),
@@ -82,8 +91,8 @@ BARRA_DA_APP = [
     ("kr", "한국어",           "ko"),
 ]
 
-# A única língua que se lê da direita para a esquerda.
-RTL = {"ar"}
+# As línguas que se leem da direita para a esquerda (o hebraico desde 10/12/2026).
+RTL = {"ar", "he"}
 
 # as chaves que vão para o <head> em vez de para o corpo
 CABECA = [
@@ -176,7 +185,10 @@ def prefixar(pagina):
         if re.match(r'^(https?:|//|#|mailto:|data:|/|\.\./|\./)', v):
             return m.group(0)
         return m.group(1) + "../" + v + m.group(3)
-    return re.sub(r'(\s(?:src|href)=")([^"]+)(")', f, pagina)
+    pagina = re.sub(r'(\s(?:src|href)=")([^"]+)(")', f, pagina)
+    # 10/12/2026: também os url() do CSS (as letras). Até aqui as 18 pastas pediam pt/fonts/…, que não existe, e os
+    # títulos saíam na letra do sistema em vez da Cormorant Garamond.
+    return re.sub(r'(url\()([^)"\']+)(\))', f, pagina)
 
 
 def url_de(pasta):
