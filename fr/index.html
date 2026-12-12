@@ -111,6 +111,13 @@ a{color:inherit}
 .hero{position:relative;background:radial-gradient(1200px 700px at 78% 30%,#1c2230 0%,var(--deep) 62%);color:var(--cream);isolation:isolate}
 .hero canvas{position:absolute;inset:0;width:100%;height:100%;z-index:-1}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:26px 0}
+/* 12/12: a barra sempre à vista, como no site do ExplorerFocus: transparente no cimo, escura quando se desce */
+.topbar{position:fixed;top:0;left:0;right:0;z-index:50;color:var(--cream);transition:background .3s,box-shadow .3s}
+.topbar .nav{transition:padding .3s}
+.topbar.solid{background:rgba(18,22,32,.88);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);box-shadow:0 1px 0 rgba(246,243,237,.08)}
+.topbar.solid .nav{padding:14px 0}
+.hero{padding-top:89px}
+html{scroll-padding-top:72px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--cream);flex-shrink:0}
 .brand svg{width:30px;height:37px}
 .brand b{font-weight:600;font-size:1.06rem;letter-spacing:.01em}
@@ -294,8 +301,7 @@ footer .social{margin:.5em 0}
 <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
 <div class="rail" aria-hidden="true"><i class="a"></i><i class="b"></i></div>
 
-<header class="hero" id="top">
-  <canvas id="lines" aria-hidden="true"></canvas>
+<div class="topbar" id="topbar">
   <div class="wrap">
     <nav class="nav" aria-label="Intrepid Parallel">
       <a class="brand" href="#top" aria-label="Intrepid Parallel">
@@ -336,6 +342,11 @@ footer .social{margin:.5em 0}
       </details>
       </div>
     </nav>
+  </div>
+</div>
+<header class="hero" id="top">
+  <canvas id="lines" aria-hidden="true"></canvas>
+  <div class="wrap">
 
     <div class="hero-grid">
       <div>
@@ -490,6 +501,10 @@ footer .social{margin:.5em 0}
 <script>
 (function(){
   var d=document.documentElement; d.classList.add("js");
+
+  /* a barra de cima: escura quando se desce */
+  var tb=document.getElementById("topbar");
+  if(tb){var pinta=function(){tb.classList.toggle("solid",window.scrollY>8);};pinta();window.addEventListener("scroll",pinta,{passive:true});}
   var calm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* a entrada suave das secções */
