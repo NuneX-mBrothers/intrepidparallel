@@ -78,6 +78,7 @@ window.I18N["el"] = {
  "close.big": "Πλάι πλάι, χωρίς φόβο.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Γράψτε μας:",
+ "foot.antispam": "Πολιτική κατά του spam",
  "foot.legal": "Νομική σημείωση",
  "foot.nocookies": "Χωρίς cookies. Τίποτα δεν φορτώνεται από τρίτους.",
  "og.title": "Intrepid Parallel — Πλάι πλάι, χωρίς φόβο",

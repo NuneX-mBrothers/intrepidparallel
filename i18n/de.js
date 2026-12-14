@@ -78,6 +78,7 @@ window.I18N["de"] = {
  "close.big": "Seite an Seite, ohne Furcht.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Schreib uns:",
+ "foot.antispam": "Anti-Spam-Richtlinie",
  "foot.legal": "Impressum",
  "foot.nocookies": "Keine Cookies. Nichts wird von Dritten geladen.",
  "og.title": "Intrepid Parallel — Seite an Seite, ohne Furcht",

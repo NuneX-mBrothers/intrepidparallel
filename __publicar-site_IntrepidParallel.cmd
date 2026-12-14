@@ -125,7 +125,7 @@ if not "%~1"=="" set "MSG=%~1"
 echo.
 echo [4/5] GitHub: commit e push...
 git status --short
-git add index.html legal.html llms.txt og.png robots.txt sitemap.xml favicon.ico assets fonts i18n tools pt br es fr it de pl ru ar hi zh zh-tw ja ko el tr uk he .gitignore __publicar-site_IntrepidParallel.cmd
+git add index.html legal.html anti-spam-policy.html llms.txt og.png robots.txt sitemap.xml favicon.ico assets fonts i18n tools pt br es fr it de pl ru ar hi zh zh-tw ja ko el tr uk he .gitignore __publicar-site_IntrepidParallel.cmd
 if errorlevel 1 (
     echo [ERRO] git add falhou. O site ja esta no servidor.
     pause

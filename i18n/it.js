@@ -78,6 +78,7 @@ window.I18N["it"] = {
  "close.big": "Fianco a fianco, senza paura.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Scrivici:",
+ "foot.antispam": "Politica anti-spam",
  "foot.legal": "Note legali",
  "foot.nocookies": "Nessun cookie. Niente caricato da terzi.",
  "og.title": "Intrepid Parallel — Fianco a fianco, senza paura",

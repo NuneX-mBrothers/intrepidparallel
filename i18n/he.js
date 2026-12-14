@@ -78,6 +78,7 @@ window.I18N["he"] = {
  "close.big": "זה לצד זה, ללא חת.",
  "close.small": "Side by side, unafraid.",
  "close.write": "אפשר לכתוב לנו:",
+ "foot.antispam": "מדיניות נגד דואר זבל",
  "foot.legal": "מידע משפטי",
  "foot.nocookies": "בלי עוגיות. שום דבר לא נטען מצד שלישי.",
  "og.title": "Intrepid Parallel — זה לצד זה, ללא חת",

@@ -78,6 +78,7 @@ window.I18N["ko"] = {
  "close.big": "나란히, 두려움 없이.",
  "close.small": "Side by side, unafraid.",
  "close.write": "문의:",
+ "foot.antispam": "스팸 방지 정책",
  "foot.legal": "법적 고지",
  "foot.nocookies": "쿠키 없음. 제3자로부터 아무것도 불러오지 않습니다.",
  "og.title": "Intrepid Parallel — 나란히, 두려움 없이",

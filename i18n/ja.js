@@ -78,6 +78,7 @@ window.I18N["ja"] = {
  "close.big": "並んで、恐れずに。",
  "close.small": "Side by side, unafraid.",
  "close.write": "お問い合わせ：",
+ "foot.antispam": "迷惑メール防止ポリシー",
  "foot.legal": "法的事項",
  "foot.nocookies": "Cookie は使いません。第三者からは何も読み込みません。",
  "og.title": "Intrepid Parallel — 並んで、恐れずに",

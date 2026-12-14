@@ -78,6 +78,7 @@ window.I18N["ar"] = {
  "close.big": "جنبًا إلى جنب، بلا خوف.",
  "close.small": "Side by side, unafraid.",
  "close.write": "راسلنا:",
+ "foot.antispam": "سياسة مكافحة الرسائل غير المرغوب فيها",
  "foot.legal": "إشعار قانوني",
  "foot.nocookies": "لا ملفات تعريف ارتباط. لا شيء يُحمَّل من أطراف ثالثة.",
  "og.title": "Intrepid Parallel — جنبًا إلى جنب، بلا خوف",

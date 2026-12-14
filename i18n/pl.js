@@ -78,6 +78,7 @@ window.I18N["pl"] = {
  "close.big": "Ramię w ramię, bez lęku.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Napisz do nas:",
+ "foot.antispam": "Polityka antyspamowa",
  "foot.legal": "Informacje prawne",
  "foot.nocookies": "Bez plików cookie. Nic nie jest ładowane od stron trzecich.",
  "og.title": "Intrepid Parallel — Ramię w ramię, bez lęku",

@@ -78,6 +78,7 @@ window.I18N["hi"] = {
  "close.big": "साथ-साथ, बिना डर।",
  "close.small": "Side by side, unafraid.",
  "close.write": "हमें लिखें:",
+ "foot.antispam": "स्पैम-विरोधी नीति",
  "foot.legal": "कानूनी सूचना",
  "foot.nocookies": "कोई कुकी नहीं। तीसरे पक्ष से कुछ भी लोड नहीं होता।",
  "og.title": "Intrepid Parallel — साथ-साथ, बिना डर",

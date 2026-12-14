@@ -21,7 +21,7 @@ import tarfile
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LINGUAS = {"pt", "br", "es", "fr", "it", "de", "pl", "ru", "ar", "hi", "zh", "zh-tw", "ja", "ko", "el", "tr", "uk", "he"}
-VAI = {"index.html", "legal.html", "llms.txt", "og.png", "robots.txt", "sitemap.xml", "favicon.ico", "assets", "fonts"} | LINGUAS
+VAI = {"index.html", "legal.html", "anti-spam-policy.html", "llms.txt", "og.png", "robots.txt", "sitemap.xml", "favicon.ico", "assets", "fonts"} | LINGUAS
 FICA = {".git", ".gitignore", ".gitattributes", ".claude", "tools", "i18n", "email", "icone", "404.html", "README.md"}
 PROIBIDOS = {"mbrothers", "logviewer", "explorerfocus", "email", "raiz", "saude"}
 

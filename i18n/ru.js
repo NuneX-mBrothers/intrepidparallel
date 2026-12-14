@@ -78,6 +78,7 @@ window.I18N["ru"] = {
  "close.big": "Рядом, без страха.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Напишите нам:",
+ "foot.antispam": "Политика против спама",
  "foot.legal": "Правовая информация",
  "foot.nocookies": "Без cookie. Ничего не загружается от третьих сторон.",
  "og.title": "Intrepid Parallel — Рядом, без страха",

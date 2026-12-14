@@ -78,6 +78,7 @@ window.I18N["zh-TW"] = {
  "close.big": "並肩而行，無所畏懼。",
  "close.small": "Side by side, unafraid.",
  "close.write": "寫信給我們：",
+ "foot.antispam": "反垃圾郵件政策",
  "foot.legal": "法律聲明",
  "foot.nocookies": "不使用 Cookie。不載入任何第三方內容。",
  "og.title": "Intrepid Parallel — 並肩而行，無所畏懼",

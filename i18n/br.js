@@ -78,6 +78,7 @@ window.I18N["br"] = {
  "close.big": "Lado a lado, sem medo.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Escreva para nós:",
+ "foot.antispam": "Política antispam",
  "foot.legal": "Aviso legal",
  "foot.nocookies": "Sem cookies. Nada vem de terceiros.",
  "og.title": "Intrepid Parallel — Lado a lado, sem medo",

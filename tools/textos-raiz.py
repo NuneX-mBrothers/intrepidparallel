@@ -71,7 +71,7 @@ T["en"] = {
  "lv.link": "Visit LogViewer",
  "progs.brand": "Our programs carry the mBrothers name. mBrothers is a brand used by Intrepid Parallel, Lda.",
  "close.big": "Side by side, unafraid.", "close.small": "Lado a lado, sem medo.", "close.write": "Write to us:",
- "foot.legal": "Legal notice", "foot.nocookies": "No cookies. Nothing loaded from third parties.",
+ "foot.antispam": "Anti-spam policy", "foot.legal": "Legal notice", "foot.nocookies": "No cookies. Nothing loaded from third parties.",
 }
 
 T["pt"] = {
@@ -129,11 +129,12 @@ T["pt"] = {
  "lv.link": "Ver o LogViewer",
  "progs.brand": "Os nossos programas levam o nome mBrothers. A mBrothers é uma marca usada pela Intrepid Parallel, Lda.",
  "close.big": "Lado a lado, sem medo.", "close.small": "Side by side, unafraid.", "close.write": "Escreve-nos:",
- "foot.legal": "Aviso legal", "foot.nocookies": "Sem cookies. Nada vem de terceiros.",
+ "foot.antispam": "Política anti-spam", "foot.legal": "Aviso legal", "foot.nocookies": "Sem cookies. Nada vem de terceiros.",
 }
 
 T["br"] = dict(T["pt"])
 T["br"].update({
+ "foot.antispam": "Política antispam",
  "meta.desc": "A Intrepid Parallel, Lda faz software para Windows em Lisboa: o ExplorerFocus e o The Absolute LogViewer. Feito com rigor, entregue com cuidado, para andar ao lado de quem o usa.",
  "lang.label": "Idioma",
  "skip": "Pular para o conteúdo",
@@ -218,7 +219,7 @@ T["es"] = {
  "lv.link": "Ver LogViewer",
  "progs.brand": "Nuestros programas llevan el nombre mBrothers. mBrothers es una marca usada por Intrepid Parallel, Lda.",
  "close.big": "Al lado, sin miedo.", "close.small": "Side by side, unafraid.", "close.write": "Escríbenos:",
- "foot.legal": "Aviso legal", "foot.nocookies": "Sin cookies. Nada viene de terceros.",
+ "foot.antispam": "Política antispam", "foot.legal": "Aviso legal", "foot.nocookies": "Sin cookies. Nada viene de terceros.",
 }
 
 T["fr"] = {
@@ -276,7 +277,7 @@ T["fr"] = {
  "lv.link": "Découvrir LogViewer",
  "progs.brand": "Nos programmes portent le nom mBrothers. mBrothers est une marque utilisée par Intrepid Parallel, Lda.",
  "close.big": "Côte à côte, sans crainte.", "close.small": "Side by side, unafraid.", "close.write": "Écrivez-nous :",
- "foot.legal": "Mentions légales", "foot.nocookies": "Aucun cookie. Rien n’est chargé depuis des tiers.",
+ "foot.antispam": "Politique anti-spam", "foot.legal": "Mentions légales", "foot.nocookies": "Aucun cookie. Rien n’est chargé depuis des tiers.",
 }
 
 T["it"] = {
@@ -334,7 +335,7 @@ T["it"] = {
  "lv.link": "Scopri LogViewer",
  "progs.brand": "I nostri programmi portano il nome mBrothers. mBrothers è un marchio usato da Intrepid Parallel, Lda.",
  "close.big": "Fianco a fianco, senza paura.", "close.small": "Side by side, unafraid.", "close.write": "Scrivici:",
- "foot.legal": "Note legali", "foot.nocookies": "Nessun cookie. Niente caricato da terzi.",
+ "foot.antispam": "Politica anti-spam", "foot.legal": "Note legali", "foot.nocookies": "Nessun cookie. Niente caricato da terzi.",
 }
 
 T["de"] = {
@@ -392,7 +393,7 @@ T["de"] = {
  "lv.link": "LogViewer ansehen",
  "progs.brand": "Unsere Programme tragen den Namen mBrothers. mBrothers ist eine von Intrepid Parallel, Lda genutzte Marke.",
  "close.big": "Seite an Seite, ohne Furcht.", "close.small": "Side by side, unafraid.", "close.write": "Schreib uns:",
- "foot.legal": "Impressum", "foot.nocookies": "Keine Cookies. Nichts wird von Dritten geladen.",
+ "foot.antispam": "Anti-Spam-Richtlinie", "foot.legal": "Impressum", "foot.nocookies": "Keine Cookies. Nichts wird von Dritten geladen.",
 }
 
 T["pl"] = {
@@ -450,7 +451,7 @@ T["pl"] = {
  "lv.link": "Zobacz LogViewer",
  "progs.brand": "Nasze programy noszą nazwę mBrothers. mBrothers to marka używana przez Intrepid Parallel, Lda.",
  "close.big": "Ramię w ramię, bez lęku.", "close.small": "Side by side, unafraid.", "close.write": "Napisz do nas:",
- "foot.legal": "Informacje prawne", "foot.nocookies": "Bez plików cookie. Nic nie jest ładowane od stron trzecich.",
+ "foot.antispam": "Polityka antyspamowa", "foot.legal": "Informacje prawne", "foot.nocookies": "Bez plików cookie. Nic nie jest ładowane od stron trzecich.",
 }
 
 T["ru"] = {
@@ -508,7 +509,7 @@ T["ru"] = {
  "lv.link": "Перейти к LogViewer",
  "progs.brand": "Наши программы носят имя mBrothers. mBrothers — бренд, используемый Intrepid Parallel, Lda.",
  "close.big": "Рядом, без страха.", "close.small": "Side by side, unafraid.", "close.write": "Напишите нам:",
- "foot.legal": "Правовая информация", "foot.nocookies": "Без cookie. Ничего не загружается от третьих сторон.",
+ "foot.antispam": "Политика против спама", "foot.legal": "Правовая информация", "foot.nocookies": "Без cookie. Ничего не загружается от третьих сторон.",
 }
 
 T["ar"] = {
@@ -566,7 +567,7 @@ T["ar"] = {
  "lv.link": "زيارة LogViewer",
  "progs.brand": "تحمل برامجنا اسم mBrothers. ‏mBrothers علامة تستخدمها Intrepid Parallel, Lda.",
  "close.big": "جنبًا إلى جنب، بلا خوف.", "close.small": "Side by side, unafraid.", "close.write": "راسلنا:",
- "foot.legal": "إشعار قانوني", "foot.nocookies": "لا ملفات تعريف ارتباط. لا شيء يُحمَّل من أطراف ثالثة.",
+ "foot.antispam": "سياسة مكافحة الرسائل غير المرغوب فيها", "foot.legal": "إشعار قانوني", "foot.nocookies": "لا ملفات تعريف ارتباط. لا شيء يُحمَّل من أطراف ثالثة.",
 }
 
 T["hi"] = {
@@ -624,7 +625,7 @@ T["hi"] = {
  "lv.link": "LogViewer देखें",
  "progs.brand": "हमारे प्रोग्राम mBrothers नाम से आते हैं। mBrothers, Intrepid Parallel, Lda द्वारा इस्तेमाल किया जाने वाला ब्रांड है।",
  "close.big": "साथ-साथ, बिना डर।", "close.small": "Side by side, unafraid.", "close.write": "हमें लिखें:",
- "foot.legal": "कानूनी सूचना", "foot.nocookies": "कोई कुकी नहीं। तीसरे पक्ष से कुछ भी लोड नहीं होता।",
+ "foot.antispam": "स्पैम-विरोधी नीति", "foot.legal": "कानूनी सूचना", "foot.nocookies": "कोई कुकी नहीं। तीसरे पक्ष से कुछ भी लोड नहीं होता।",
 }
 
 T["zh"] = {
@@ -682,7 +683,7 @@ T["zh"] = {
  "lv.link": "了解 LogViewer",
  "progs.brand": "我们的程序以 mBrothers 之名发布。mBrothers 是 Intrepid Parallel, Lda 使用的品牌。",
  "close.big": "并肩而行，无所畏惧。", "close.small": "Side by side, unafraid.", "close.write": "给我们写信：",
- "foot.legal": "法律声明", "foot.nocookies": "不使用 Cookie。不加载任何第三方内容。",
+ "foot.antispam": "反垃圾邮件政策", "foot.legal": "法律声明", "foot.nocookies": "不使用 Cookie。不加载任何第三方内容。",
 }
 
 T["zh-TW"] = {
@@ -740,7 +741,7 @@ T["zh-TW"] = {
  "lv.link": "了解 LogViewer",
  "progs.brand": "我們的程式以 mBrothers 之名發布。mBrothers 是 Intrepid Parallel, Lda 使用的品牌。",
  "close.big": "並肩而行，無所畏懼。", "close.small": "Side by side, unafraid.", "close.write": "寫信給我們：",
- "foot.legal": "法律聲明", "foot.nocookies": "不使用 Cookie。不載入任何第三方內容。",
+ "foot.antispam": "反垃圾郵件政策", "foot.legal": "法律聲明", "foot.nocookies": "不使用 Cookie。不載入任何第三方內容。",
 }
 
 T["ja"] = {
@@ -798,7 +799,7 @@ T["ja"] = {
  "lv.link": "LogViewer を見る",
  "progs.brand": "私たちのプログラムには mBrothers の名前が付いています。mBrothers は Intrepid Parallel, Lda が使用するブランドです。",
  "close.big": "並んで、恐れずに。", "close.small": "Side by side, unafraid.", "close.write": "お問い合わせ：",
- "foot.legal": "法的事項", "foot.nocookies": "Cookie は使いません。第三者からは何も読み込みません。",
+ "foot.antispam": "迷惑メール防止ポリシー", "foot.legal": "法的事項", "foot.nocookies": "Cookie は使いません。第三者からは何も読み込みません。",
 }
 
 T["ko"] = {
@@ -856,7 +857,7 @@ T["ko"] = {
  "lv.link": "LogViewer 보기",
  "progs.brand": "우리 프로그램에는 mBrothers라는 이름이 붙습니다. mBrothers는 Intrepid Parallel, Lda가 사용하는 브랜드입니다.",
  "close.big": "나란히, 두려움 없이.", "close.small": "Side by side, unafraid.", "close.write": "문의:",
- "foot.legal": "법적 고지", "foot.nocookies": "쿠키 없음. 제3자로부터 아무것도 불러오지 않습니다.",
+ "foot.antispam": "스팸 방지 정책", "foot.legal": "법적 고지", "foot.nocookies": "쿠키 없음. 제3자로부터 아무것도 불러오지 않습니다.",
 }
 
 # 10/12/2026: as 4 línguas novas (o João: «a troca do site da Intrepid para as 4 línguas adicionais, com as 4 bandeirinhas,
@@ -921,7 +922,7 @@ T["he"] = {
  "lv.link": "לאתר של LogViewer",
  "progs.brand": "התוכנות שלנו נושאות את השם mBrothers. המותג mBrothers נמצא בשימוש של Intrepid Parallel, Lda.",
  "close.big": "זה לצד זה, ללא חת.", "close.small": "Side by side, unafraid.", "close.write": "אפשר לכתוב לנו:",
- "foot.legal": "מידע משפטי", "foot.nocookies": "בלי עוגיות. שום דבר לא נטען מצד שלישי.",
+ "foot.antispam": "מדיניות נגד דואר זבל", "foot.legal": "מידע משפטי", "foot.nocookies": "בלי עוגיות. שום דבר לא נטען מצד שלישי.",
 }
 
 T["uk"] = {
@@ -983,7 +984,7 @@ T["uk"] = {
  "lv.link": "Перейти до LogViewer",
  "progs.brand": "Наші програми мають ім’я mBrothers. mBrothers — бренд, який використовує Intrepid Parallel, Lda.",
  "close.big": "Пліч-о-пліч, без страху.", "close.small": "Side by side, unafraid.", "close.write": "Напишіть нам:",
- "foot.legal": "Правова інформація", "foot.nocookies": "Без cookie. Нічого не завантажується від третіх сторін.",
+ "foot.antispam": "Політика проти спаму", "foot.legal": "Правова інформація", "foot.nocookies": "Без cookie. Нічого не завантажується від третіх сторін.",
 }
 
 T["el"] = {
@@ -1045,7 +1046,7 @@ T["el"] = {
  "lv.link": "Επισκεφθείτε το LogViewer",
  "progs.brand": "Τα προγράμματά μας φέρουν το όνομα mBrothers. Το mBrothers είναι εμπορικό σήμα που χρησιμοποιεί η Intrepid Parallel, Lda.",
  "close.big": "Πλάι πλάι, χωρίς φόβο.", "close.small": "Side by side, unafraid.", "close.write": "Γράψτε μας:",
- "foot.legal": "Νομική σημείωση", "foot.nocookies": "Χωρίς cookies. Τίποτα δεν φορτώνεται από τρίτους.",
+ "foot.antispam": "Πολιτική κατά του spam", "foot.legal": "Νομική σημείωση", "foot.nocookies": "Χωρίς cookies. Τίποτα δεν φορτώνεται από τρίτους.",
 }
 
 T["tr"] = {
@@ -1107,7 +1108,7 @@ T["tr"] = {
  "lv.link": "LogViewer sitesine gidin",
  "progs.brand": "Programlarımız mBrothers adını taşır. mBrothers, Intrepid Parallel, Lda tarafından kullanılan bir markadır.",
  "close.big": "Yan yana, korkusuzca.", "close.small": "Side by side, unafraid.", "close.write": "Bize yazın:",
- "foot.legal": "Yasal bilgiler", "foot.nocookies": "Çerez yok. Üçüncü taraflardan hiçbir şey yüklenmez.",
+ "foot.antispam": "Spam karşıtı politika", "foot.legal": "Yasal bilgiler", "foot.nocookies": "Çerez yok. Üçüncü taraflardan hiçbir şey yüklenmez.",
 }
 
 ORDEM = ["en", "pt", "br", "es", "fr", "it", "de", "pl", "ru", "ar", "hi", "zh", "zh-TW", "ja", "ko", "el", "tr", "uk", "he"]

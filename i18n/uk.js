@@ -78,6 +78,7 @@ window.I18N["uk"] = {
  "close.big": "Пліч-о-пліч, без страху.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Напишіть нам:",
+ "foot.antispam": "Політика проти спаму",
  "foot.legal": "Правова інформація",
  "foot.nocookies": "Без cookie. Нічого не завантажується від третіх сторін.",
  "og.title": "Intrepid Parallel — Пліч-о-пліч, без страху",

@@ -78,6 +78,7 @@ window.I18N["fr"] = {
  "close.big": "Côte à côte, sans crainte.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Écrivez-nous :",
+ "foot.antispam": "Politique anti-spam",
  "foot.legal": "Mentions légales",
  "foot.nocookies": "Aucun cookie. Rien n’est chargé depuis des tiers.",
  "og.title": "Intrepid Parallel — Côte à côte, sans crainte",

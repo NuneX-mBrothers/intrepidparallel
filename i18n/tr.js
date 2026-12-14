@@ -78,6 +78,7 @@ window.I18N["tr"] = {
  "close.big": "Yan yana, korkusuzca.",
  "close.small": "Side by side, unafraid.",
  "close.write": "Bize yazın:",
+ "foot.antispam": "Spam karşıtı politika",
  "foot.legal": "Yasal bilgiler",
  "foot.nocookies": "Çerez yok. Üçüncü taraflardan hiçbir şey yüklenmez.",
  "og.title": "Intrepid Parallel — Yan yana, korkusuzca",
