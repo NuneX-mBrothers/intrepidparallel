@@ -5,7 +5,7 @@ inglês; o HE, o UK, o EL e o TR desde 10/12/2026). FONTE dos dicionários raiz/
     python -X utf8 tools/textos-raiz.py      (escreve os 19 dicionários e confere as chaves)
     python -X utf8 tools/gerar-raiz.py       (gera as páginas das línguas)
 
-O inglês é o original (o raiz/index.html tem-no escrito). O tratamento é o dos outros sites: «tu» em PT, IT, ES e
+O inglês é o original (o raiz/index.html tem-no escrito). O tratamento é o dos outros sites: o PT impessoal, sem «tu» (18/12/2026); «tu» em IT, ES e
 DE, «você» no BR, «vous» no FR, «ty» no PL, «вы» no RU, «आप» no HI, neutro no JA, KO e ZH.
 ⛔ «intrepid» e «parallel», as duas palavras grandes do nome, não se traduzem: são o nome da empresa.
 """
@@ -84,7 +84,7 @@ T["pt"] = {
  "nav.name": "O nome", "nav.how": "Como trabalhamos", "nav.programs": "Programas", "nav.contact": "Contacto",
  "hero.eyebrow": "Software para Windows · Lisboa",
  "hero.h1": "Lado a lado,<br><em>sem medo.</em>",
- "hero.lead": "Fazemos software para Windows com rigor, entregamo-lo com cuidado, e fazemo-lo andar ao lado de quem o usa: trabalha no teu computador, diz o que faz, e não se mete no teu caminho.",
+ "hero.lead": "Fazemos software para Windows com rigor, entregamo-lo com cuidado, e fazemo-lo andar ao lado de quem o usa: trabalha no computador de cada um, diz o que faz, e não se mete no caminho.",
  "hero.cta1": "Os nossos programas", "hero.cta2": "Porquê este nome",
  "status.1": "Versões assinadas", "status.2": "SHA-256 publicado", "status.3": "Testado antes de cada versão", "status.4": "Sem cookies neste site",
  "name.kicker": "O nome, à letra",
@@ -105,11 +105,11 @@ T["pt"] = {
  "how.kicker": "Como trabalhamos",
  "how.h2": "Quatro caminhos, <em>uma direção.</em>",
  "how.intro": "O que o nome nos pede, todos os dias: rigor e calma, intensidade sem ruído, e respeito pelo computador que não é nosso.",
- "p1.n": "01 · Ao lado, sem entrar", "p1.h": "Os teus ficheiros são teus.",
- "p1.p": "Os nossos programas trabalham no teu computador. Os teus ficheiros e pastas nunca passam por nós, e o pouco que os programas enviam está escrito, por inteiro, na página de cada um.",
- "p1.t1": "Trabalha no teu PC", "p1.t2": "Cada pedido explicado", "p1.t3": "Nada se vende, nunca",
+ "p1.n": "01 · Ao lado, sem entrar", "p1.h": "Os ficheiros são de quem os tem.",
+ "p1.p": "Os nossos programas trabalham no computador de quem os usa. Os ficheiros e as pastas nunca passam por nós, e o pouco que os programas enviam está escrito, por inteiro, na página de cada um.",
+ "p1.t1": "Trabalha no próprio PC", "p1.t2": "Cada pedido explicado", "p1.t3": "Nada se vende, nunca",
  "p2.n": "02 · O nosso caminho", "p2.h": "A mesma direção, o nosso caminho.",
- "p2.p": "Não copiamos os grandes nem corremos contra eles. Escolhemos uma tarefa de todos os dias — encontrar os teus ficheiros, ler os teus logs — e fazemo-la a fundo, em até vinte línguas, pelo nosso caminho.",
+ "p2.p": "Não copiamos os grandes nem corremos contra eles. Escolhemos uma tarefa de todos os dias — encontrar ficheiros, ler logs — e fazemo-la a fundo, em até vinte línguas, pelo nosso caminho.",
  "p2.t1": "Ferramentas focadas", "p2.t2": "Até 20 línguas", "p2.t3": "Feito em Lisboa",
  "p3.n": "03 · Intrépido, não temerário", "p3.h": "Calma, porque foi bem feito.",
  "p3.p": "Não tremer não é arriscar às cegas. Cada versão é testada antes de sair e vai assinada, e a impressão digital de cada descarga é pública. Somos intrépidos porque somos cuidadosos.",
@@ -121,14 +121,14 @@ T["pt"] = {
  "progs.h2": "Dois instrumentos, <em>feitos para durar.</em>",
  "ef.tag": "Explorador de ficheiros · Windows 11 e 10",
  "ef.p2": "Um explorador de ficheiros para quem trabalha sempre nas mesmas pastas: perfis, uma pré-visualização que abre quase tudo, cofres cifrados compatíveis com o Cryptomator, e ligações remotas e à nuvem. E também lê e-books em inglês em voz alta e transforma-os em audiolivros.",
- "ef.note": "Grátis, com o PREMIUM para mais. Para empresas: o ExplorerFocus com o logótipo da tua empresa, para 50 computadores ou mais.",
+ "ef.note": "Grátis, com o PREMIUM para mais. Para empresas: o ExplorerFocus com o logótipo da empresa, para 50 computadores ou mais.",
  "ef.link": "Ver o ExplorerFocus",
  "lv.tag": "Visualizador de logs · Windows",
- "lv.p": "Vê os teus logs no instante em que acontecem, e pesquisa no meio deles para encontrares o que precisas: acompanhamento em tempo real, dois logs lado a lado, regras de destaque com expressões regulares e pré-visualização do contexto.",
+ "lv.p": "Os logs à vista no instante em que acontecem, com pesquisa no meio deles para encontrar o que é preciso: acompanhamento em tempo real, dois logs lado a lado, regras de destaque com expressões regulares e pré-visualização do contexto.",
  "lv.note": "Grátis, para uso pessoal e comercial. Escuro, claro, ou igual ao Windows.",
  "lv.link": "Ver o LogViewer",
  "progs.brand": "Os nossos programas levam o nome mBrothers. A mBrothers é uma marca usada pela Intrepid Parallel, Lda.",
- "close.big": "Lado a lado, sem medo.", "close.small": "Side by side, unafraid.", "close.write": "Escreve-nos:",
+ "close.big": "Lado a lado, sem medo.", "close.small": "Side by side, unafraid.", "close.write": "Para nos escrever:",
  "foot.antispam": "Política anti-spam", "foot.legal": "Aviso legal", "foot.nocookies": "Sem cookies. Nada vem de terceiros.",
 }
 
